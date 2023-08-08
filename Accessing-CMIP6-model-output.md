@@ -13,8 +13,7 @@ Let's say that you've already decided you want to use some version of GFDL's CM4
 - `Grid Label` : The type of grid. Usually either on original grid (gn) or regular grid (gr)
 - `Variable` : Which fields from product to download (e.g. temperature = "thetao")
 
-Using this we can identify the full product string for 3D temperature projections for GFDL's CM4 under the ssp245 scenario. Giving us: `	
-CMIP6.ScenarioMIP.NOAA-GFDL.GFDL-CM4.ssp245.r1i1p1f1.Omon.thetao.gr`
+Using this we can identify the full product string for 3D temperature projections for GFDL's CM4 under the ssp245 scenario. Giving us: `CMIP6.ScenarioMIP.NOAA-GFDL.GFDL-CM4.ssp245.r1i1p1f1.Omon.thetao.gr`
 
 ### Downloading data
 
